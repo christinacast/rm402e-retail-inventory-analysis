@@ -13,7 +13,7 @@ We study how discounts are associated with daily unit sales. We compare sales on
 | File | Content |
 | --- | --- |
 | [RM402E_Retail_Inventory_Group_Project.ipynb](RM402E_Retail_Inventory_Group_Project.ipynb) | Notebook with the Python code, charts, results and interpretations |
-| `retail_store_inventory.csv` | Dataset with 73,100 records and 15 columns, downloadable from Kaggle |
+| [retail_store_inventory(1).csv](retail_store_inventory%281%29.csv) | Dataset with 73,100 records and 15 columns | Dataset with 73,100 records and 15 columns, downloadable from Kaggle |
 
 We used the synthetic [Retail Store Inventory Forecasting Dataset from Kaggle](https://www.kaggle.com/datasets/anirudhchauhan/retail-store-inventory-forecasting-dataset). It covers 20 products across five stores. Each row represents one product in one store on one day.
 
@@ -40,6 +40,7 @@ We used the synthetic [Retail Store Inventory Forecasting Dataset from Kaggle](h
 - The average differences varied by store, from **−2.91 to +7.77 units** per product per day.
 - Linear regression achieved a test MAE of **88.46 units**, compared with **88.48 units** for the historical-average baseline. Both forecasts had practically the same average error on the test period.
 
+![Observed and predicted mean sales on test dates](sales_forecast.png)
 - *Daily averages across the 100 store–product combinations. The reported MAE is
 calculated at the individual store–product–day level.*
 
